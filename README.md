@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img width="100%" src="assets/hero-dark.svg" alt="Oi, eu sou a Luana Pinheiro: Ciência da Computação, sites e sistemas sob medida, gestão de projetos, cofundadora do Manas Tech, criadora do app Bem Ali? e palestrante. De Eirunepé para Manaus, Amazonas.">
+  <img width="100%" src="assets/hero-dark.svg" alt="Oi, eu sou a Luana Pinheiro: cientista da computação, sites e sistemas sob medida, gestão de projetos, cofundadora do Manas Tech, criadora do app Bem Ali? e palestrante. De Eirunepé para Manaus, Amazonas.">
 </picture>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ### Sobre mim
 
-Sou de Eirunepé, moro em Manaus e estou concluindo Ciência da Computação na UniNorte. Trabalho com suporte em tecnologia, gosto de gestão de projetos e produtos digitais e sou cofundadora do Manas Tech.
+Sou de Eirunepé, moro em Manaus e sou graduada em Ciência da Computação pela UniNorte. Trabalho com suporte em tecnologia, gosto de gestão de projetos e produtos digitais e sou cofundadora do Manas Tech.
 
 ### Sites e sistemas
 
