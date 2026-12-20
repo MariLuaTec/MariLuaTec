@@ -43,7 +43,7 @@ Crio sites e sistemas personalizados para negócios. Para pedir o seu, me chama 
 | mai. 2025 – jan. 2026 | CETAM | Estágio na Gerência de TI |
 | jan. 2025 – jan. 2026 | PyLadies Manaus | Organizadora |
 | abr. 2025 – ago. 2025 | UniNorte | Monitora de lógica de programação |
-| abr. 2024 – jul. 2024 | Compass UOL | Estágio com Java |
+| abr. 2024 – jul. 2024 | Compass UOL | Bolsista em desenvolvimento Java |
 | 2020 – 2022 | IFAM Eirunepé | Técnico em Informática, representante dos alunos e voluntária no curso básico de Libras |
 
 </details>
