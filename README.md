@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.linkedin.com/in/luana-pinheiro-maraes"><img align="top" width="19.8%" src="assets/nav-linkedin.svg" alt="LinkedIn"></a><a href="https://www.instagram.com/luanapinheiro.tec/"><img align="top" width="19.8%" src="assets/nav-instagram.svg" alt="Instagram"></a><a href="https://github.com/MariLuaTec?tab=repositories"><img align="top" width="19.8%" src="assets/nav-lua.svg" alt="Meus repositórios"></a><a href="https://bemaliturismo.com.br"><img align="top" width="19.8%" src="assets/nav-bemali.svg" alt="Bem Ali?"></a><a href="https://www.instagram.com/manastech_/"><img align="top" width="19.8%" src="assets/nav-manastech.svg" alt="Manas Tech"></a>
+<a href="https://www.linkedin.com/in/luana-pinheiro-maraes"><img align="top" width="19.8%" src="assets/nav-linkedin.svg" alt="LinkedIn"></a><a href="https://www.instagram.com/luanapinheiro.tec/"><img align="top" width="19.8%" src="assets/nav-instagram.svg" alt="Instagram"></a><a href="https://luanapinheiro.vercel.app"><img align="top" width="19.8%" src="assets/nav-lua.svg" alt="Meu site"></a><a href="https://bemaliturismo.com.br"><img align="top" width="19.8%" src="assets/nav-bemali.svg" alt="Bem Ali?"></a><a href="https://www.instagram.com/manastech_/"><img align="top" width="19.8%" src="assets/nav-manastech.svg" alt="Manas Tech"></a>
 </p>
 
 <picture>
@@ -30,6 +30,7 @@ Crio sites e sistemas personalizados para negócios. Para pedir o seu, me chama 
 
 ### Projetos
 
+- **[Meu site](https://luanapinheiro.vercel.app)**: portfólio com trajetória, projetos, palestras e eventos.
 - **[Bem Ali?](https://bemaliturismo.com.br)**: guia gratuito de turismo em Manaus, com restaurantes, passeios, agenda de eventos e roteiros, em português, inglês e espanhol.
 - **Portal do Jambu**: jogo feito em equipe na UniNorte (2025).
 - **Educacash**: app de educação financeira para jovens, feito em equipe com React (2024).
